@@ -177,6 +177,7 @@
                             Foreground="Black"
                             FontWeight="Bold"
                             x:Name="btnLogin"
+                            IsDefault="True"
                             Click="btnLogin_Click">
                         <Button.BorderBrush>
                             <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\guiararam\\Desktop\\disenyo-de-interfaces\\06_Proyecto_Definitivo_y_Examen\\proyectoDefinitivo\\proyectoDefinitivo\\proyectoDefinitivo.csproj": {}
+    "C:\\Users\\guiararam\\source\\repos\\proyecto_Intermodular\\proyectoDefinitivo\\proyectoDefinitivo.csproj": {}
   },
   "projects": {
-    "C:\\Users\\guiararam\\Desktop\\disenyo-de-interfaces\\06_Proyecto_Definitivo_y_Examen\\proyectoDefinitivo\\proyectoDefinitivo\\proyectoDefinitivo.csproj": {
+    "C:\\Users\\guiararam\\source\\repos\\proyecto_Intermodular\\proyectoDefinitivo\\proyectoDefinitivo.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\guiararam\\Desktop\\disenyo-de-interfaces\\06_Proyecto_Definitivo_y_Examen\\proyectoDefinitivo\\proyectoDefinitivo\\proyectoDefinitivo.csproj",
+        "projectUniqueName": "C:\\Users\\guiararam\\source\\repos\\proyecto_Intermodular\\proyectoDefinitivo\\proyectoDefinitivo.csproj",
         "projectName": "proyectoDefinitivo",
-        "projectPath": "C:\\Users\\guiararam\\Desktop\\disenyo-de-interfaces\\06_Proyecto_Definitivo_y_Examen\\proyectoDefinitivo\\proyectoDefinitivo\\proyectoDefinitivo.csproj",
+        "projectPath": "C:\\Users\\guiararam\\source\\repos\\proyecto_Intermodular\\proyectoDefinitivo\\proyectoDefinitivo.csproj",
         "packagesPath": "C:\\Users\\guiararam\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\guiararam\\Desktop\\disenyo-de-interfaces\\06_Proyecto_Definitivo_y_Examen\\proyectoDefinitivo\\proyectoDefinitivo\\obj\\",
+        "outputPath": "C:\\Users\\guiararam\\Source\\Repos\\proyecto_Intermodular\\proyectoDefinitivo\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\guiararam\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -54,9 +54,27 @@
               "target": "Package",
               "version": "[5.4.0, )"
             },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.34, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.34, )"
+            },
+            "Microsoft.EntityFrameworkCore.Proxies": {
+              "target": "Package",
+              "version": "[8.0.34, )"
+            },
             "Microsoft.Extensions.DependencyInjection": {
               "target": "Package",
               "version": "[8.0.1, )"
+            },
+            "MySql.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.31, )"
             }
           },
           "imports": [

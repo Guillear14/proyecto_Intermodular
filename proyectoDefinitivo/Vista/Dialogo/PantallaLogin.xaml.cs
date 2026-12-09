@@ -11,10 +11,12 @@
 //        la muestra (_mainWindow.Show()) y cierra el login (this.Close()).
 // =========================================================================
 
-using System;
-using System.Windows;
+using di.proyecto.clase._2026.Servicios;
+using di.proyecto.clase._2026.Servicios.Interfaces;
 using MahApps.Metro.Controls;
 using MahApps.Metro.Controls.Dialogs;
+using System;
+using System.Windows;
 
 namespace proyectoDefinitivo.Vista.Dialogo
 {
@@ -23,40 +25,57 @@ namespace proyectoDefinitivo.Vista.Dialogo
         private readonly MainWindow _mainWindow;
         private readonly Func<olvidarContraseña> _olvidarContraseñaFactory;
         private readonly Func<registro> _registroFactory;
+        private readonly Func<MainWindow> _mainWindowFactory;
+        private readonly IUsuarioServicio _usuarioServicio;
 
         // Constructor con Inyección de Dependencias (recibe MainWindow desde App.xaml.cs)
         // Asegúrate de añadir los dos "Func<...>" dentro de estos paréntesis
+
+        private readonly UsuarioSesion _usuarioSesion;
+
         public PantallaLogin(
-            MainWindow mainWindow,
+            Func<MainWindow> mainWindowFactory,
             Func<olvidarContraseña> olvidarContraseñaFactory,
-            Func<registro> registroFactory)
+            Func<registro> registroFactory,
+            IUsuarioServicio usuarioServicio,
+            UsuarioSesion usuarioSesion)
         {
             InitializeComponent();
-            _mainWindow = mainWindow;
+            _mainWindowFactory = mainWindowFactory;
             _olvidarContraseñaFactory = olvidarContraseñaFactory;
             _registroFactory = registroFactory;
+            _usuarioServicio = usuarioServicio;
+            _usuarioSesion = usuarioSesion;
         }
 
         // Evento Click asíncrono del botón "Iniciar Sesión"
         private async void btnLogin_Click(object sender, RoutedEventArgs e)
         {
-            // 1. Validar que el TextBox de correo y el PasswordBox no estén vacíos
-            if (string.IsNullOrEmpty(txtcorreo.Text) || string.IsNullOrEmpty(passClaveAcceso.Password))
+            string correo = txtcorreo.Text;
+            string claveAcceso = passClaveAcceso.Password;
+
+            if (string.IsNullOrEmpty(correo) || string.IsNullOrEmpty(claveAcceso))
             {
-                // Muestra diálogo modal embebido de MahApps.Metro
                 await this.ShowMessageAsync("Error de inicio de sesión", "Por favor, ingrese su correo y contraseña.");
+                return;
+            }
+
+            var usuario = await _usuarioServicio.LoginAsync(correo, claveAcceso);
+
+            if (usuario != null)
+            {
+                _usuarioSesion.UsuarioActual = usuario;   // guardar la sesión
+
+                MainWindow mainWindow = _mainWindowFactory();
+                Application.Current.MainWindow = mainWindow;
+                mainWindow.Show();
+                this.Close();
             }
             else
             {
-                // 2. Cambiar la ventana principal de la aplicación y abrirla
-                Application.Current.MainWindow = _mainWindow;
-                _mainWindow.Show();
-
-                // 3. Cerrar la ventana de Login actual
-                this.Close();
+                await this.ShowMessageAsync("Error de inicio de sesión", "Correo o contraseña incorrectos.");
             }
         }
-
 
         private void btnOlvidarContraseña_Click(object sender, RoutedEventArgs e)
         {

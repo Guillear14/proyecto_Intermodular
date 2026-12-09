@@ -1,18 +1,22 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\guiararam\\Desktop\\disenyo-de-interfaces\\06_Proyecto_Definitivo_y_Examen\\proyectoDefinitivo\\",
+  "WorkspaceRootPath": "C:\\Users\\guiararam\\source\\repos\\proyecto_Intermodular\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{DFCABAB2-3936-4084-AF92-91D27666B36F}|proyectoDefinitivo\\proyectoDefinitivo.csproj|c:\\users\\guiararam\\desktop\\disenyo-de-interfaces\\06_proyecto_definitivo_y_examen\\proyectodefinitivo\\proyectodefinitivo\\vista\\dialogo\\olvidarcontrase\u00F1a.xaml||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{DFCABAB2-3936-4084-AF92-91D27666B36F}|proyectoDefinitivo\\proyectoDefinitivo.csproj|solutionrelative:proyectodefinitivo\\vista\\dialogo\\olvidarcontrase\u00F1a.xaml||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{DFCABAB2-3936-4084-AF92-91D27666B36F}|proyectoDefinitivo\\proyectoDefinitivo.csproj|c:\\users\\guiararam\\source\\repos\\proyecto_intermodular\\proyectodefinitivo\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFCABAB2-3936-4084-AF92-91D27666B36F}|proyectoDefinitivo\\proyectoDefinitivo.csproj|solutionrelative:proyectodefinitivo\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DFCABAB2-3936-4084-AF92-91D27666B36F}|proyectoDefinitivo\\proyectoDefinitivo.csproj|c:\\users\\guiararam\\desktop\\disenyo-de-interfaces\\06_proyecto_definitivo_y_examen\\proyectodefinitivo\\proyectodefinitivo\\vista\\dialogo\\olvidarcontrase\u00F1a.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{DFCABAB2-3936-4084-AF92-91D27666B36F}|proyectoDefinitivo\\proyectoDefinitivo.csproj|solutionrelative:proyectodefinitivo\\vista\\dialogo\\olvidarcontrase\u00F1a.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{DFCABAB2-3936-4084-AF92-91D27666B36F}|proyectoDefinitivo\\proyectoDefinitivo.csproj|c:\\users\\guiararam\\source\\repos\\proyecto_intermodular\\proyectodefinitivo\\modelos\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFCABAB2-3936-4084-AF92-91D27666B36F}|proyectoDefinitivo\\proyectoDefinitivo.csproj|solutionrelative:proyectodefinitivo\\modelos\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DFCABAB2-3936-4084-AF92-91D27666B36F}|proyectoDefinitivo\\proyectoDefinitivo.csproj|c:\\users\\guiararam\\desktop\\disenyo-de-interfaces\\06_proyecto_definitivo_y_examen\\proyectodefinitivo\\proyectodefinitivo\\vista\\dialogo\\olvidarcontrase\u00F1a.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DFCABAB2-3936-4084-AF92-91D27666B36F}|proyectoDefinitivo\\proyectoDefinitivo.csproj|solutionrelative:proyectodefinitivo\\vista\\dialogo\\olvidarcontrase\u00F1a.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DFCABAB2-3936-4084-AF92-91D27666B36F}|proyectoDefinitivo\\proyectoDefinitivo.csproj|c:\\users\\guiararam\\source\\repos\\proyecto_intermodular\\proyectodefinitivo\\mainwindow.xaml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{DFCABAB2-3936-4084-AF92-91D27666B36F}|proyectoDefinitivo\\proyectoDefinitivo.csproj|solutionrelative:proyectodefinitivo\\mainwindow.xaml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFCABAB2-3936-4084-AF92-91D27666B36F}|proyectoDefinitivo\\proyectoDefinitivo.csproj|c:\\users\\guiararam\\source\\repos\\proyecto_intermodular\\proyectodefinitivo\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DFCABAB2-3936-4084-AF92-91D27666B36F}|proyectoDefinitivo\\proyectoDefinitivo.csproj|solutionrelative:proyectodefinitivo\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,40 +38,41 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "olvidarContrase\u00F1a.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\guiararam\\Desktop\\disenyo-de-interfaces\\06_Proyecto_Definitivo_y_Examen\\proyectoDefinitivo\\proyectoDefinitivo\\Vista\\Dialogo\\olvidarContrase\u00F1a.xaml.cs",
-              "RelativeDocumentMoniker": "proyectoDefinitivo\\Vista\\Dialogo\\olvidarContrase\u00F1a.xaml.cs",
-              "ToolTip": "C:\\Users\\guiararam\\Desktop\\disenyo-de-interfaces\\06_Proyecto_Definitivo_y_Examen\\proyectoDefinitivo\\proyectoDefinitivo\\Vista\\Dialogo\\olvidarContrase\u00F1a.xaml.cs",
-              "RelativeToolTip": "proyectoDefinitivo\\Vista\\Dialogo\\olvidarContrase\u00F1a.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\guiararam\\source\\repos\\proyecto_Intermodular\\proyectoDefinitivo\\Modelos\\Usuario.cs",
+              "RelativeDocumentMoniker": "proyectoDefinitivo\\Modelos\\Usuario.cs",
+              "ToolTip": "C:\\Users\\guiararam\\source\\repos\\proyecto_Intermodular\\proyectoDefinitivo\\Modelos\\Usuario.cs",
+              "RelativeToolTip": "proyectoDefinitivo\\Modelos\\Usuario.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAADwvywAAABhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-13T07:07:16.487Z",
+              "WhenOpened": "2026-12-09T07:56:10.033Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "olvidarContrase\u00F1a.xaml",
-              "DocumentMoniker": "C:\\Users\\guiararam\\Desktop\\disenyo-de-interfaces\\06_Proyecto_Definitivo_y_Examen\\proyectoDefinitivo\\proyectoDefinitivo\\Vista\\Dialogo\\olvidarContrase\u00F1a.xaml",
-              "RelativeDocumentMoniker": "proyectoDefinitivo\\Vista\\Dialogo\\olvidarContrase\u00F1a.xaml",
-              "ToolTip": "C:\\Users\\guiararam\\Desktop\\disenyo-de-interfaces\\06_Proyecto_Definitivo_y_Examen\\proyectoDefinitivo\\proyectoDefinitivo\\Vista\\Dialogo\\olvidarContrase\u00F1a.xaml*",
-              "RelativeToolTip": "proyectoDefinitivo\\Vista\\Dialogo\\olvidarContrase\u00F1a.xaml*",
-              "ViewState": "AgIAAGMAAAAAAAAAAAAAAHMAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-11-13T07:07:21.462Z",
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\guiararam\\source\\repos\\proyecto_Intermodular\\proyectoDefinitivo\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "proyectoDefinitivo\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\guiararam\\source\\repos\\proyecto_Intermodular\\proyectoDefinitivo\\MainWindow.xaml.cs",
+              "RelativeToolTip": "proyectoDefinitivo\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB4AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T07:17:14.587Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "olvidarContrase\u00F1a.xaml",
-              "DocumentMoniker": "C:\\Users\\guiararam\\Desktop\\disenyo-de-interfaces\\06_Proyecto_Definitivo_y_Examen\\proyectoDefinitivo\\proyectoDefinitivo\\Vista\\Dialogo\\olvidarContrase\u00F1a.xaml",
-              "RelativeDocumentMoniker": "proyectoDefinitivo\\Vista\\Dialogo\\olvidarContrase\u00F1a.xaml",
-              "ToolTip": "C:\\Users\\guiararam\\Desktop\\disenyo-de-interfaces\\06_Proyecto_Definitivo_y_Examen\\proyectoDefinitivo\\proyectoDefinitivo\\Vista\\Dialogo\\olvidarContrase\u00F1a.xaml*",
-              "RelativeToolTip": "proyectoDefinitivo\\Vista\\Dialogo\\olvidarContrase\u00F1a.xaml*",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\guiararam\\source\\repos\\proyecto_Intermodular\\proyectoDefinitivo\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "proyectoDefinitivo\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\guiararam\\source\\repos\\proyecto_Intermodular\\proyectoDefinitivo\\MainWindow.xaml",
+              "RelativeToolTip": "proyectoDefinitivo\\MainWindow.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-11-13T07:06:55.008Z",
+              "WhenOpened": "2026-12-09T07:14:19.331Z",
               "EditorCaption": ""
             }
           ]
@@ -83,6 +88,39 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "FloatingWindowState": {
+        "Id": "35aac41f-da79-4bce-9245-0b47ff11a93e",
+        "Display": 1,
+        "X": 1,
+        "Y": 1,
+        "Width": 1364,
+        "Height": 718,
+        "WindowState": 2
+      },
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\guiararam\\source\\repos\\proyecto_Intermodular\\proyectoDefinitivo\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "proyectoDefinitivo\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\guiararam\\source\\repos\\proyecto_Intermodular\\proyectoDefinitivo\\MainWindow.xaml",
+              "RelativeToolTip": "proyectoDefinitivo\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-09T07:14:08.964Z",
+              "EditorCaption": ""
             }
           ]
         }

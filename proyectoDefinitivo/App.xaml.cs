@@ -8,10 +8,14 @@
 //      primera ventana de la aplicación (sin usar StartupUri en App.xaml).
 // =========================================================================
 
+using di.proyecto.clase._2026.Datos.Repositorios;
+using di.proyecto.clase._2026.Servicios;
+using di.proyecto.clase._2026.Servicios.Interfaces;
 using Microsoft.Extensions.DependencyInjection;
+using proyectoDefinitivo.Modelos;
+using proyectoDefinitivo.Vista.Dialogo;
 using System;
 using System.Windows;
-using proyectoDefinitivo.Vista.Dialogo;
 
 namespace proyectoDefinitivo
 {
@@ -29,6 +33,9 @@ public App()
 private static void ConfigureServices(IServiceCollection services)
 {
    
+    services.AddDbContextFactory<ProyectoContext>();
+    services.AddLogging();
+
 
     services.AddTransient<PantallaLogin>();
     services.AddTransient<registro>();
@@ -39,7 +46,13 @@ private static void ConfigureServices(IServiceCollection services)
     services.AddTransient<Func<registro>>(sp => () => sp.GetRequiredService<registro>());
     services.AddTransient<Func<olvidarContraseña>>(sp => () => sp.GetRequiredService<olvidarContraseña>());
     services.AddTransient<Func<MainWindow>>(sp => () => sp.GetRequiredService<MainWindow>());
-}
+    
+    services.AddTransient<IUsuarioRepositorio, UsuarioRepositorio>();
+            services.AddSingleton<UsuarioSesion>();
+            services.AddScoped<IUsuarioRepositorio, UsuarioRepositorio>();
+            services.AddScoped<IUsuarioServicio, UsuarioServicio>();
+            services.AddSingleton<UsuarioSesion>();
+        }
 
 protected override void OnStartup(StartupEventArgs e)
 {

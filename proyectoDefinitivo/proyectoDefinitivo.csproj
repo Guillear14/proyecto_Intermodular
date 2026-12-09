@@ -19,11 +19,9 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="Datos\Repositorios\" />
     <Folder Include="Modelos\" />
     <Folder Include="Recursos\Estilos\" />
     <Folder Include="Recursos\Iconos\" />
-    <Folder Include="Servicios\Interfaces\" />
     <Folder Include="ViewModel\" />
     <Folder Include="Vista\UserControl\" />
   </ItemGroup>
@@ -31,7 +29,14 @@
   <ItemGroup>
     <PackageReference Include="MahApps.Metro" Version="2.4.11" />
     <PackageReference Include="MaterialDesignThemes.MahApps" Version="5.4.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.0.34" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.34">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Proxies" Version="8.0.34" />
     <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="8.0.1" />
+    <PackageReference Include="MySql.EntityFrameworkCore" Version="8.0.31" />
   </ItemGroup>
 
   <ItemGroup>
