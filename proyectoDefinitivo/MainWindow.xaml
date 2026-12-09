@@ -51,8 +51,8 @@
                 <ColumnDefinition Width="*" />
             </Grid.ColumnDefinitions>
             <Grid.RowDefinitions>
-                <!-- Fila 0: Panel superior ancho -->
-                <RowDefinition Height="1*" />
+                <!-- Fila 0: Panel superior ancho (proporcional, con límites) -->
+                <RowDefinition Height="0.6*" MinHeight="90" MaxHeight="200" />
                 <!-- Fila 1: Paneles medios -->
                 <RowDefinition Height="1.5*" />
                 <!-- Fila 2: Paneles inferiores -->
@@ -65,38 +65,85 @@
             <Border Margin="10"
                     Grid.Column="0" Grid.Row="0"
                     Grid.ColumnSpan="3"
-                    BorderBrush="#C79F86" 
-                    BorderThickness="2" 
-                    CornerRadius="25" 
-                    Background="#B3101826">
+                    BorderBrush="#C79F86"
+                    BorderThickness="2"
+                    CornerRadius="25"
+                    Background="#B3101826"
+                    Padding="15,5">
 
                 <!-- Sombra exterior difuminada -->
                 <Border.Effect>
                     <DropShadowEffect BlurRadius="40" ShadowDepth="10" Direction="270" Color="Black" Opacity="1" />
                 </Border.Effect>
 
-                <StackPanel>
-                    <TextBlock Text="Panel Del Propietario"
-                               FontSize="24"
-                               FontWeight="Bold"
-                               Foreground="#C79F86"
-                               HorizontalAlignment="Center"
-                               VerticalAlignment="Center" />
-                    <TextBlock x:Name="txtBienvenida"
-                        FontSize="16"
-                        Foreground="White"
-                        HorizontalAlignment="Center"
-                        VerticalAlignment="Center"/>
-                </StackPanel>
+                <Grid>
+                    <!-- Columnas laterales iguales para que el título quede en el centro exacto -->
+                    <Grid.ColumnDefinitions>
+                        <!-- Logo -->
+                        <ColumnDefinition Width="*"/>
+                        <!-- Título y bienvenida -->
+                        <ColumnDefinition Width="2*"/>
+                        <!-- Fecha y hora -->
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <!-- Logo: crece y se encoge con la altura del panel -->
+                    <Image Grid.Column="0"
+                           Source="/Recursos/Imagenes/LogoOscur-removebg-preview.png"
+                           Stretch="Uniform"
+                           HorizontalAlignment="Left"
+                           VerticalAlignment="Center"
+                           Margin="5"/>
+
+                    <!-- Título y bienvenida: centrado y escalado según el tamaño de la ventana -->
+                    <Viewbox Grid.Column="1"
+                             Stretch="Uniform"
+                             StretchDirection="Both"
+                             HorizontalAlignment="Center"
+                             VerticalAlignment="Center"
+                             Margin="10,5">
+                        <StackPanel>
+                            <TextBlock Text="Panel Del Propietario"
+                                       FontSize="24"
+                                       FontWeight="Bold"
+                                       Foreground="#C79F86"
+                                       HorizontalAlignment="Center"/>
+                            <TextBlock x:Name="txtBienvenida"
+                                       FontSize="16"
+                                       Foreground="White"
+                                       HorizontalAlignment="Center"/>
+                        </StackPanel>
+                    </Viewbox>
+
+                    <!-- Fecha y hora: también escala -->
+                    <Viewbox Grid.Column="2"
+                             Stretch="Uniform"
+                             StretchDirection="Both"
+                             HorizontalAlignment="Right"
+                             VerticalAlignment="Center"
+                             Margin="10,10">
+                        <StackPanel>
+                            <TextBlock x:Name="txtHora"
+                                       FontSize="22"
+                                       FontWeight="Bold"
+                                       Foreground="#C79F86"
+                                       HorizontalAlignment="Right"/>
+                            <TextBlock x:Name="txtFecha"
+                                       FontSize="14"
+                                       Foreground="White"
+                                       HorizontalAlignment="Right"/>
+                        </StackPanel>
+                    </Viewbox>
+                </Grid>
             </Border>
 
             <!-- Panel Izquierdo Alto (ocupa Fila 1 y Fila 2) -->
             <Border Margin="10"
                     Grid.Column="0" Grid.Row="1"
                     Grid.RowSpan="2"
-                    BorderBrush="#C79F86" 
-                    BorderThickness="2" 
-                    CornerRadius="25" 
+                    BorderBrush="#C79F86"
+                    BorderThickness="2"
+                    CornerRadius="25"
                     Background="#B3101826"
                     Padding="20">
 
@@ -113,9 +160,9 @@
             <!-- Panel Central Superior -->
             <Border Margin="10"
                     Grid.Column="1" Grid.Row="1"
-                    BorderBrush="#C79F86" 
-                    BorderThickness="2" 
-                    CornerRadius="25" 
+                    BorderBrush="#C79F86"
+                    BorderThickness="2"
+                    CornerRadius="25"
                     Background="#B3101826"
                     Padding="20">
 
@@ -132,9 +179,9 @@
             <!-- Panel Central Inferior -->
             <Border Margin="10"
                     Grid.Column="1" Grid.Row="2"
-                    BorderBrush="#C79F86" 
-                    BorderThickness="2" 
-                    CornerRadius="25" 
+                    BorderBrush="#C79F86"
+                    BorderThickness="2"
+                    CornerRadius="25"
                     Background="#B3101826"
                     Padding="20">
 
@@ -151,9 +198,9 @@
             <!-- Panel Derecho Superior -->
             <Border Margin="10"
                     Grid.Column="2" Grid.Row="1"
-                    BorderBrush="#C79F86" 
-                    BorderThickness="2" 
-                    CornerRadius="25" 
+                    BorderBrush="#C79F86"
+                    BorderThickness="2"
+                    CornerRadius="25"
                     Background="#B3101826"
                     Padding="20">
 
@@ -170,9 +217,9 @@
             <!-- Panel Derecho Inferior -->
             <Border Margin="10"
                     Grid.Column="2" Grid.Row="2"
-                    BorderBrush="#C79F86" 
-                    BorderThickness="2" 
-                    CornerRadius="25" 
+                    BorderBrush="#C79F86"
+                    BorderThickness="2"
+                    CornerRadius="25"
                     Background="#B3101826"
                     Padding="20">
 
